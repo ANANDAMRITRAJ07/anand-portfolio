@@ -2,7 +2,7 @@ const jobs = [
   {
     role: "WordPress Developer",
     company: "vSplash Techlabs Pvt. Ltd.",
-    period: "May 2025 – Present",
+    period: "May 2025 – October 2026",
     points: [
       "Develop and maintain responsive WordPress and WooCommerce websites, translating Figma designs into production-ready experiences.",
       "Customize themes, layouts and CMS workflows using Beaver Builder and custom frontend code.",
